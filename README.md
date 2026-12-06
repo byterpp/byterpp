@@ -1,0 +1,19 @@
+### Hi, I'm Bartek 👋
+
+I build LLM agents and RAG systems, and I measure whether they actually work.
+My engineering thesis is about training neural networks for audio denoising.
+
+**Projects**
+
+- **[repo-fixer-agent](https://github.com/byterpp/repo-fixer-agent)**: a coding agent and a reviewer agent that fix
+  bugs in Python repositories, plus an 11-task benchmark with hidden tests. qwen3.6:35b solves 11/11 locally,
+  qwen3:8b 4/11, and the trajectories show exactly why the small model fails (edit loops, search loops).
+- **[doc-qa-rag](https://github.com/byterpp/doc-qa-rag)**: question answering over documents with hybrid
+  search (BM25 + embeddings), checked citations, honest "I don't know", retrieval metrics (hit@k, MRR) and an MCP server.
+- **[ml-experiment-agent](https://github.com/byterpp/ml-experiment-agent)**: a tool-calling agent that analyses
+  neural network training runs: compares runs, detects divergence, overfitting and underfitting, and plots metrics.
+
+All three run fully locally with open models through Ollama, have tests that run without any model,
+and include evaluations with the real results, including the failures.
+
+**Stack:** Python, LLM tool calling, RAG, MCP, Ollama, pytest
