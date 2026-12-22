@@ -24,6 +24,9 @@ My engineering thesis is a real-time neural noise suppressor for voice chat.
 - **[pomocnik-pracy](https://github.com/byterpp/pomocnik-pracy)**: compares job ads (Polish or English) with a CV, using
   explicit rules instead of a model: every match comes with a quote from the CV or a reason, and gaps are listed. Reads
   ads from five job boards, tracks applications and reminders. Plain Python, no dependencies.
+- **[co-ugotowac](https://github.com/byterpp/co-ugotowac)**: "what can I cook?" in Polish: matches the food at home with
+  988 recipes, works out which purchases make the most new dishes possible, and estimates calories, macros and salt from
+  kitchen measures. Plain Python, no dependencies.
 - **[ml-experiment-agent](https://github.com/byterpp/ml-experiment-agent)**: a tool-calling agent that analyses
   neural network training runs: compares runs, detects divergence, overfitting and underfitting, and plots metrics.
 - **[cztery-suwy](https://github.com/byterpp/cztery-suwy)** ([live](https://byterpp.github.io/cztery-suwy/)): an
