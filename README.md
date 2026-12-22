@@ -18,6 +18,9 @@ My engineering thesis is a real-time neural noise suppressor for voice chat.
   qwen3:8b 4/11, and the trajectories show exactly why the small model fails (edit loops, search loops).
 - **[doc-qa-rag](https://github.com/byterpp/doc-qa-rag)**: question answering over documents with hybrid
   search (BM25 + embeddings), checked citations, honest "I don't know", retrieval metrics (hit@k, MRR) and an MCP server.
+- **[szukacz-zdjec](https://github.com/byterpp/szukacz-zdjec)**: private photo search in Polish, fully local: finds
+  pictures by what is in them, by text on them and by date (SigLIP 2, OCR, SQLite). Measuring it on 3,600 photos exposed
+  two ranking flaws, and fixing them raised top-10 accuracy for short queries from 66% to 82%.
 - **[ml-experiment-agent](https://github.com/byterpp/ml-experiment-agent)**: a tool-calling agent that analyses
   neural network training runs: compares runs, detects divergence, overfitting and underfitting, and plots metrics.
 - **[cztery-suwy](https://github.com/byterpp/cztery-suwy)** ([live](https://byterpp.github.io/cztery-suwy/)): an
