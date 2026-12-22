@@ -29,6 +29,9 @@ My engineering thesis is a real-time neural noise suppressor for voice chat.
   kitchen measures. Plain Python, no dependencies.
 - **[ml-experiment-agent](https://github.com/byterpp/ml-experiment-agent)**: a tool-calling agent that analyses
   neural network training runs: compares runs, detects divergence, overfitting and underfitting, and plots metrics.
+- **[ewolucja-stworkow](https://github.com/byterpp/ewolucja-stworkow)** ([live](https://byterpp.github.io/ewolucja-stworkow/)):
+  a 3D browser game in which people nobody taught to walk evolve until they can run and box. Physics, evolution and
+  skinned bodies written from scratch in JavaScript on top of three.js, with Web Workers doing the learning.
 - **[cztery-suwy](https://github.com/byterpp/cztery-suwy)** ([live](https://byterpp.github.io/cztery-suwy/)): an
   interactive landing page for a fictional car workshop, with a procedural four-stroke engine in three.js. Scrolling
   turns the crank, the price list is an exploded view, and all sound is synthesised in the browser.
