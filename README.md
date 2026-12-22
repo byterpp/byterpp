@@ -10,6 +10,9 @@ My engineering thesis is a real-time neural noise suppressor for voice chat.
   adapted to 16 kHz and trained from scratch, with its own audio engine, GUI and evaluation on unseen speakers and
   noises. Beats the original RNNoise on my test set (e.g. 16.9 vs 14.4 dB SI-SDR with keyboard noise) at ~9% of
   one CPU core.
+- **[llm-inference-engine](https://github.com/byterpp/llm-inference-engine)**: an LLM inference server from scratch in
+  PyTorch, with OpenAI and Ollama APIs: continuous batching, paged KV cache with prefix sharing, speculative decoding and
+  grammar-constrained JSON. 4,500 tokens/s with 64 users (Qwen3-0.6B, RTX 4070 SUPER), and doc-qa-rag runs on it unchanged.
 - **[repo-fixer-agent](https://github.com/byterpp/repo-fixer-agent)**: a coding agent and a reviewer agent that fix
   bugs in Python repositories, plus an 11-task benchmark with hidden tests. qwen3.6:35b solves 11/11 locally,
   qwen3:8b 4/11, and the trajectories show exactly why the small model fails (edit loops, search loops).
