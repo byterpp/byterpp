@@ -20,6 +20,9 @@ My engineering thesis is a real-time neural noise suppressor for voice chat.
   search (BM25 + embeddings), checked citations, honest "I don't know", retrieval metrics (hit@k, MRR) and an MCP server.
 - **[ml-experiment-agent](https://github.com/byterpp/ml-experiment-agent)**: a tool-calling agent that analyses
   neural network training runs: compares runs, detects divergence, overfitting and underfitting, and plots metrics.
+- **[cztery-suwy](https://github.com/byterpp/cztery-suwy)** ([live](https://byterpp.github.io/cztery-suwy/)): an
+  interactive landing page for a fictional car workshop, with a procedural four-stroke engine in three.js. Scrolling
+  turns the crank, the price list is an exploded view, and all sound is synthesised in the browser.
 
 The agent projects run fully locally with open models through Ollama, have tests that run without any model,
 and include evaluations with the real results, including the failures.
