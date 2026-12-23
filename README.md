@@ -29,6 +29,13 @@ My engineering thesis is a real-time neural noise suppressor for voice chat.
   kitchen measures. Plain Python, no dependencies.
 - **[ml-experiment-agent](https://github.com/byterpp/ml-experiment-agent)**: a tool-calling agent that analyses
   neural network training runs: compares runs, detects divergence, overfitting and underfitting, and plots metrics.
+- **[ramie-robota](https://github.com/byterpp/ramie-robota)** ([live](https://byterpp.github.io/ramie-robota/)): a robot arm
+  that taught itself to grasp: PPO written from scratch in PyTorch, 8,192 arms at once in MuJoCo Warp, 24 minutes on an
+  RTX 4070 SUPER. It delivers 96% of toys in 8 seconds, 95% while someone interferes. The network runs in the browser on
+  the same physics (WebAssembly), so you can hand it toys or snatch them away.
+- **[polska-z-lotu-ptaka](https://github.com/byterpp/polska-z-lotu-ptaka)** ([live](https://byterpp.github.io/polska-z-lotu-ptaka/)):
+  a flight over real lidar terrain of Poland in the browser, at sunrise, above the mist or in snow. Streaming levels of
+  detail, a physically based sky, mountain shadows and volumetric mist, written on top of three.js.
 - **[ewolucja-stworkow](https://github.com/byterpp/ewolucja-stworkow)** ([live](https://byterpp.github.io/ewolucja-stworkow/)):
   a 3D browser game in which people nobody taught to walk evolve until they can run and box. Physics, evolution and
   skinned bodies written from scratch in JavaScript on top of three.js, with Web Workers doing the learning.
