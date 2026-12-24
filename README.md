@@ -18,6 +18,8 @@ engineering role. I build LLM systems and train neural networks, and I measure w
 
 ### More AI
 
+- **[llm-distillation](https://github.com/byterpp/llm-distillation)**: a language model made smaller by removing layers
+  and distilling from the original. With 20 of 28 layers it picks the same next token 80% of the time and is 31% faster
 - **[doc-qa-rag](https://github.com/byterpp/doc-qa-rag)**: questions about documents, with hybrid search, checked citations,
   an honest "I don't know" and an MCP server
 - **[szukacz-zdjec](https://github.com/byterpp/szukacz-zdjec)**: private photo search in Polish by content, text and date.
